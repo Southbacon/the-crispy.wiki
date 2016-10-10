@@ -1,1 +1,1 @@
-Welcome to the the-crispy wiki!
+This is documentation for The Crispy repository!
