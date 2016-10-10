@@ -1,6 +1,6 @@
 This is documentation for the Crispy bot repository!
 
-#Deciphering the Issue Queue
+##Deciphering the Issue Queue
 * Issues should be labeled with one of the existing projects or with the `feature request` label. They may or may not have another label
 * New issue descriptions should use this markdown to start (not required for discovery tickets, because some requirements might not exist yet):
   ```
