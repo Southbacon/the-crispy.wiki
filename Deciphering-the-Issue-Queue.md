@@ -7,7 +7,7 @@
 
   ![The resulting reaction.](https://s3.amazonaws.com/ellies-images/issue-vote3.png)
 
-  **All issues are open for discussion in either Github issues or in the #the-crispy Slack channel.**
+  **All issues are open for discussion in either [Github issues](https://github.com/Southbacon/the-crispy/issues) or in the [#the-crispy Slack channel](https://southbacon.slack.com/messages/the-crispy/).**
 
 * Once feature requests are discussed and decided on, the following actions should be taken:
   * If the team decides that the feature request will be useful and should be integrated, we can change the issue to an [enhancement](https://github.com/Southbacon/the-crispy/labels/enhancement) and create a separate new tag to categorize all new issues for the new feature.
