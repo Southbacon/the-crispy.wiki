@@ -1,4 +1,4 @@
- ## Voting on New Features, Issue Labelling and Answering Open Questions in Issues
+## Voting on New Features, Issue Labelling and Answering Open Questions in Issues
 * Issues should be labeled with one of the existing projects or with the `feature request` label. They may or may not have another label.
 * Team members may make their vote on a feature request by responding to the original issue description with either a thumbs up :+1: or thumbs down :-1:.
 
