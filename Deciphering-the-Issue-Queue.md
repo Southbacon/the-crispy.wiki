@@ -1,9 +1,11 @@
 * Issues should be labeled with one of the existing projects or with the `feature request` label. They may or may not have another label.
 * Team members may make their vote on a feature request by responding to the original issue description with either a thumbs up :+1: or thumbs down :-1:.
 
-  1. ![The main issue description.](https://s3.amazonaws.com/ellies-images/issue-vote.png)
-     ![React to the main issue description.](https://s3.amazonaws.com/ellies-images/issue-vote2.png)
-  2. ![The resulting reaction.](https://s3.amazonaws.com/ellies-images/issue-vote3.png)
+  ![The main issue description.](https://s3.amazonaws.com/ellies-images/issue-vote.png)
+
+  ![React to the main issue description.](https://s3.amazonaws.com/ellies-images/issue-vote2.png)
+
+  ![The resulting reaction.](https://s3.amazonaws.com/ellies-images/issue-vote3.png)
 
 * Once feature requests are discussed and decided on, the following actions should be taken:
   * If the team decides that the feature request will be useful and should be integrated, we can change the issue to an `enhancement` and create a separate new tag to categorize all new issues for the new feature.
