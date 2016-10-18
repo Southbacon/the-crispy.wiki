@@ -7,6 +7,8 @@
 
   ![The resulting reaction.](https://s3.amazonaws.com/ellies-images/issue-vote3.png)
 
+  **All issues are open for discussion in either Github issues or in the #the-crispy Slack channel.**
+
 * Once feature requests are discussed and decided on, the following actions should be taken:
   * If the team decides that the feature request will be useful and should be integrated, we can change the issue to an `enhancement` and create a separate new tag to categorize all new issues for the new feature.
   * If the team decides that the feature will not be useful, we can close the feature request issue.
