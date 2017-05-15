@@ -1,4 +1,6 @@
 * Issues should be labeled with one of the existing projects or with the [feature request](https://github.com/Southbacon/the-crispy/labels/feature%20request) label. They may or may not have another label.
+* Issues are assigned to a milestone depending on their urgency and/or if functionality related to the issue is sent to the same milestone.
+* Milestones are versioned using [Semantic Versioning](http://semver.org/).
 * Team members may make their vote on a feature request by responding to the original issue description with either a thumbs up :+1: or thumbs down :-1:.
 
   ![The main issue description.](https://s3.amazonaws.com/ellies-images/issue-vote.png)
